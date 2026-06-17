@@ -1,0 +1,131 @@
+# Mini Calculator in Go
+
+A simple command-line calculator built with Go.
+It accepts two numbers and an arithmetic operator from the user, then performs the calculation.
+
+## Features
+
+* Addition (`+`)
+* Subtraction (`-`)
+* Multiplication (`*`)
+* Division (`/`)
+* Input validation for:
+
+  * Invalid numbers
+  * Invalid operators
+
+
+## Technologies Used
+
+* Go (Golang)
+* Standard `fmt` package
+
+---
+
+## How It Works
+
+1. The program asks for the first number.
+2. It asks for an operator (`+`, `-`, `*`, `/`).
+3. It validates the operator.
+4. It asks for the second number.
+5. It performs the calculation and displays the result.
+
+
+## Example Usage
+
+```bash
+Welcome, enter your first number
+10
+
+Enter an operator: (+-*/)
+*
+
+Enter second number
+5
+
+10 * 5 = 50
+```
+
+
+## Invalid Input Example
+
+### Invalid Number
+
+```bash
+Welcome, enter your first number
+abc
+
+Invalid first number
+```
+
+### Invalid Operator
+
+```bash
+Enter an operator: (+-*/)
+%
+
+Invalid operator %
+```
+
+---
+
+## Installation & Running
+
+### 1. Install Go
+
+Download and install Go from:
+
+[Go Official Website](https://go.dev?utm_source=chatgpt.com)
+
+
+### 2. Clone the Project
+
+```bash
+git clone https://github.com/gcbyte/mini_calculator.git
+cd project
+```
+
+
+### 3. Run the Program
+
+```bash
+go run main.go
+```
+
+
+## Project Structure
+
+```bash
+.
+├── main.go
+└── README.md
+```
+
+## Concepts Practiced
+
+This project helps beginners understand:
+
+* Variables
+* User input with `fmt.Scanf`
+* Error handling
+* Conditional statements
+* Switch statements
+* Basic arithmetic operations
+* Functions in Go
+
+---
+
+## Future Improvements
+
+Possible upgrades:
+
+* Handle division by zero
+* Support continuous calculations
+* Add loops so users can calculate multiple times
+* Build a GUI version
+* Add scientific calculator features
+
+
+## Author
+
+Built by Goodness Chidinma while learning Go 
